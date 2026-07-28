@@ -137,6 +137,7 @@ h1 {
 
 .visual-panel {
   display: grid;
+  align-content: start;
   gap: 14px;
   padding: 18px;
   border-right: 1px solid var(--line);
@@ -155,16 +156,34 @@ h1 {
   isolation: isolate;
 }
 
+.photo-image,
+.photo-slot img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo-image {
+  z-index: -2;
+  object-position: 50% 50%;
+  transition: opacity 180ms ease, object-position 180ms ease;
+}
+
+.photo-slot img {
+  z-index: -2;
+  object-position: 50% 50%;
+  transition: transform 450ms ease;
+}
+
 .photo-hero::before,
 .photo-slot::before {
   content: "";
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(135deg, rgba(240, 190, 34, 0.9), transparent 34%),
-    repeating-linear-gradient(90deg, rgba(255, 246, 231, 0.95) 0 10px, transparent 10px 26px),
-    linear-gradient(145deg, #111 0%, #33231d 52%, #d8b78f 100%);
-  z-index: -2;
+  background: #2f241e;
+  z-index: -3;
 }
 
 .photo-hero::after,
@@ -176,36 +195,6 @@ h1 {
     radial-gradient(circle at 72% 28%, rgba(232, 54, 38, 0.24), transparent 22%),
     linear-gradient(to top, rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.08) 54%, rgba(0, 0, 0, 0.18));
   z-index: -1;
-}
-
-.photo-hero[data-variant="2"]::before,
-.photo-slot[data-photo="2"]::before {
-  background:
-    radial-gradient(circle at 26% 42%, #f16c4d 0 12%, transparent 13%),
-    radial-gradient(circle at 72% 32%, #f0be22 0 10%, transparent 11%),
-    linear-gradient(135deg, #193423, #f3dace 52%, #2f241e);
-}
-
-.photo-hero[data-variant="3"]::before,
-.photo-slot[data-photo="3"]::before {
-  background:
-    linear-gradient(90deg, rgba(255, 246, 231, 0.72), transparent),
-    linear-gradient(145deg, #87a58f, #f3dace 48%, #171717);
-}
-
-.photo-hero[data-variant="4"]::before,
-.photo-slot[data-photo="4"]::before {
-  background:
-    radial-gradient(circle at 80% 28%, #e83626 0 9%, transparent 10%),
-    radial-gradient(circle at 36% 58%, #f0be22 0 14%, transparent 15%),
-    linear-gradient(145deg, #110f0f, #2f241e 54%, #846a52);
-}
-
-.photo-hero[data-variant="5"]::before,
-.photo-slot[data-photo="5"]::before {
-  background:
-    linear-gradient(135deg, rgba(216, 183, 143, 0.86), transparent 38%),
-    linear-gradient(90deg, #f3dace, #82a8ab 50%, #2f241e);
 }
 
 .photo-kicker {
@@ -238,7 +227,7 @@ h1 {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  min-height: 98px;
+  height: 118px;
   overflow: hidden;
   padding: 10px;
   border: 1px solid rgba(255, 246, 231, 0.22);
@@ -246,11 +235,16 @@ h1 {
   color: var(--cream);
   cursor: pointer;
   text-align: left;
+  isolation: isolate;
 }
 
 .photo-slot.active {
   outline: 2px solid var(--cream);
   outline-offset: -2px;
+}
+
+.photo-slot:hover img {
+  transform: scale(1.06);
 }
 
 .photo-slot small {
@@ -502,7 +496,7 @@ blockquote cite {
   }
 
   .photo-slot {
-    min-height: 86px;
+    height: 92px;
   }
 
   .case-content {
