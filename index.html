@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Кейс Resetpoints: оффсайт для крупного банка</title>
+    <meta
+      name="description"
+      content="Прототип карточки кейса Resetpoints: анонимизированный оффсайт для топ-команды и middle management крупного банка."
+    />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F3DACE'/%3E%3Cpath d='M16 18h32v6H16zm0 11h32v6H16zm0 11h32v6H16z' fill='%232F241E'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar" aria-label="Resetpoints case prototype">
+        <a class="brand" href="https://resetpoints.com/ru/" target="_blank" rel="noreferrer">Resetpoints</a>
+        <nav class="nav">
+          <a href="#case-card">Карточка</a>
+          <a href="#case-detail">Страница кейса</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="intro">
+          <p class="eyebrow">Case section concept / anonymous client</p>
+          <h1>Карточка кейса, которая продает не “ивент”, а ощущение точной сборки.</h1>
+          <p class="intro-copy">
+            Пример для крупного банка: 50 участников, летний оффсайт для топ-команды и middle management,
+            мягкая официальная часть, сильный отдых и вовлечение без тяжелой повестки.
+          </p>
+        </section>
+
+        <section id="case-card" class="case-card" aria-labelledby="case-title">
+          <div class="visual-panel">
+            <div class="photo-hero" data-active-photo>
+              <span class="photo-kicker">Фото 1 / 5</span>
+              <strong>Здесь будет главное фото</strong>
+              <small>шатер, декор, летний offsite</small>
+            </div>
+
+            <div class="photo-grid" aria-label="Галерея из пяти фото-заглушек">
+              <button class="photo-slot active" type="button" data-photo="1" aria-label="Фото 1: декор и welcome-зона">
+                <span>01</span>
+                <small>Welcome</small>
+              </button>
+              <button class="photo-slot" type="button" data-photo="2" aria-label="Фото 2: командная игра">
+                <span>02</span>
+                <small>Game</small>
+              </button>
+              <button class="photo-slot" type="button" data-photo="3" aria-label="Фото 3: участники на площадке">
+                <span>03</span>
+                <small>People</small>
+              </button>
+              <button class="photo-slot" type="button" data-photo="4" aria-label="Фото 4: вечерняя программа">
+                <span>04</span>
+                <small>Evening</small>
+              </button>
+              <button class="photo-slot" type="button" data-photo="5" aria-label="Фото 5: свободное общение">
+                <span>05</span>
+                <small>Afterglow</small>
+              </button>
+            </div>
+          </div>
+
+          <article class="case-content">
+            <div class="case-meta">
+              <span>Крупный банк</span>
+              <span>Лето 2026</span>
+              <span>50 участников</span>
+            </div>
+
+            <p class="eyebrow">Offsite / top team + middle management</p>
+            <h2 id="case-title">Оффсайт для управленческой команды: встретиться живыми людьми, а не только ролями</h2>
+
+            <p class="lead">
+              Мы собрали двухдневный выезд без перегруженной стратегической повестки: короткая официальная часть,
+              легкие командные активности, вечер в шатре, музыка, BBQ и свободное время на территории отеля.
+            </p>
+
+            <div class="facts" aria-label="Ключевые параметры кейса">
+              <div>
+                <span>Задача</span>
+                <strong>Снять рабочее напряжение и вернуть команде чувство близости</strong>
+              </div>
+              <div>
+                <span>Формат</span>
+                <strong>2 дня, загородный отель, отдых + мягкое вовлечение</strong>
+              </div>
+              <div>
+                <span>Результат</span>
+                <strong>Единение, легкость и “мы правда рядом” после плотного сезона</strong>
+              </div>
+            </div>
+
+            <blockquote>
+              <p>Это было 10 из 10.</p>
+              <cite>Отзыв клиента</cite>
+            </blockquote>
+
+            <a class="case-button" href="#case-detail" aria-label="Посмотреть полный кейс">
+              <span>Посмотреть кейс</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h12.2l-4.6-4.6L14 6l7 7-7 7-1.4-1.4 4.6-4.6H5v-2Z" />
+              </svg>
+            </a>
+          </article>
+        </section>
+
+        <section id="case-detail" class="case-detail" aria-labelledby="detail-title">
+          <div class="detail-heading">
+            <p class="eyebrow">Expanded case page preview</p>
+            <h2 id="detail-title">Что именно было собрано</h2>
+            <p>
+              Драматургия проекта строилась вокруг простого состояния: дать участникам выйти из операционного режима,
+              увидеть друг друга вне привычных ролей и прожить общий летний опыт без давления “надо срочно что-то решить”.
+            </p>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <span>12:00</span>
+              <h3>Приезд и welcome</h3>
+              <p>Мягкий старт, навигация, фуршет и сбор группы в одном ритме.</p>
+            </div>
+            <div class="timeline-item">
+              <span>12:30</span>
+              <h3>Короткая официальная часть</h3>
+              <p>Открытие, общий контекст, статус и вопросы без превращения дня в конференцию.</p>
+            </div>
+            <div class="timeline-item">
+              <span>15:00</span>
+              <h3>Командная игра</h3>
+              <p>Легкая активность, в которой можно включиться без неловкости и соревноваться по-доброму.</p>
+            </div>
+            <div class="timeline-item">
+              <span>17:30</span>
+              <h3>Вечер в шатре</h3>
+              <p>Разделение на команды, Olympic games, BBQ, кавер-группа, бар, чайная зона и караоке.</p>
+            </div>
+            <div class="timeline-item">
+              <span>День 2</span>
+              <h3>Свободное время</h3>
+              <p>SPA, прогулки, пляж, сапы и спокойное завершение без обязательной утренней нагрузки.</p>
+            </div>
+          </div>
+
+          <div class="result-band">
+            <div>
+              <p class="eyebrow">Effect</p>
+              <h2>После выезда осталось ощущение, что встретились близкие люди.</h2>
+            </div>
+            <p>
+              Для такой аудитории результатом была не “галочка тимбилдинга”, а качественная смена атмосферы:
+              люди смеялись, смешивались между командами, оставались общаться после официальной части и уезжали
+              с теплым общим воспоминанием, которое можно дальше использовать как внутреннюю опору.
+            </p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
